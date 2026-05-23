@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "async": "^3.2.6",
+    "axios": "^1.16.0",
+    "chalk": "^4.1.2",
+    "colors": "^1.4.0",
+    "hpack": "^1.0.0",
+    "node-bash-title": "^0.0.2",
+    "puppeteer": "^24.42.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "random-referer": "^0.0.4",
+    "request": "^2.88.2",
+    "user-agents": "^2.1.48"
+  }
+}
